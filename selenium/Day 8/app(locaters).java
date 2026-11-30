@@ -1,3 +1,4 @@
+
 package org.example;
 
 import org.openqa.selenium.By;
@@ -62,7 +63,7 @@ public class allLocators {
             Thread.sleep(3000);
 
             try {
-                highlight(driver, driver.findElement(By.tagName("h1")));
+                highlight(driver, driver.findElement(By.tagName("h")));
             } catch (Exception e) {
                 System.out.println("Heading not found: " + e.getMessage());
             }
